@@ -1,0 +1,1 @@
+&copy; 2015 DockDogs<sup>&reg;</sup> Inc.
